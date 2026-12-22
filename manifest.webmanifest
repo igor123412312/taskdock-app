@@ -1,0 +1,87 @@
+{
+  "id": "./",
+  "name": "TaskDock",
+  "short_name": "TaskDock",
+  "description": "Задачі, спільні списки, покупки, календар і звички",
+  "lang": "uk",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f5f6f5",
+  "theme_color": "#f5f6f5",
+  "icons": [
+    {
+      "src": "assets/icons/app192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/app512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/mask192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "assets/icons/mask512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Нова задача",
+      "url": "./?do=add",
+      "icons": [
+        {
+          "src": "assets/icons/app192.png",
+          "sizes": "192x192",
+          "type": "image/png",
+          "purpose": "any"
+        }
+      ]
+    },
+    {
+      "name": "Покупки",
+      "url": "./?do=shop",
+      "icons": [
+        {
+          "src": "assets/icons/app192.png",
+          "sizes": "192x192",
+          "type": "image/png",
+          "purpose": "any"
+        }
+      ]
+    },
+    {
+      "name": "Списки",
+      "url": "./?do=lists",
+      "icons": [
+        {
+          "src": "assets/icons/app192.png",
+          "sizes": "192x192",
+          "type": "image/png",
+          "purpose": "any"
+        }
+      ]
+    }
+  ],
+  "share_target": {
+    "action": "./",
+    "method": "GET",
+    "enctype": "application/x-www-form-urlencoded",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url"
+    }
+  }
+}
